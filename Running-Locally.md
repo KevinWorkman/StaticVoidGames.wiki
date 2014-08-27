@@ -15,6 +15,7 @@ You only need to do this if you'll be interacting with uploads (new games, image
 ### Step 4: Download the code from GitHub
 
 ### Step 5: Build the code
+Setting up eclipse: link to Tomcat, run mvn eclipse:eclipse
 You can either use an IDE of your choice, or build using maven from the command line.
 
 ### Step 6: Put it all together
