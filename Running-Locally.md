@@ -7,10 +7,10 @@ You need this to build the code.
 This will turn your computer into a server.
 
 ### Step 3: Download the local database
-I still need to create this. Coming soon.
+Go to [this page](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-Database) for instructions.
 
 ### Step 3.5 (OPTIONAL): Download the S3 zip and upload it to your own S3 account.
-You only need to do this if you'll be interacting with uploads (new games, images, etc). This requires an AWS account.
+You only need to do this if you'll be interacting with uploads (new games, images, etc). This requires an AWS account. I still have to put this together.
 
 ### Step 4: Download the code from GitHub
 
