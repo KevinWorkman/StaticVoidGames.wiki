@@ -14,7 +14,7 @@ You can use any IDE to modify the code, but Eclipse is what I use, so I figured 
 * Unzip that directory wherever you want.
 
 ### Step 3: Download the source
-* Go to the [repository homepage](https://github.com/KevinWorkman/StaticVoidGames) and either clone or fork the repository. This will give you a copy of the source code.
+* Go to the [repository homepage](https://github.com/KevinWorkman/StaticVoidGames) and either clone or fork the repository. This will give you a copy of the source code in your own GitHub repository.
 * Go to the [local database](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-Database) page and download the latest copy of the local database. Unzip it anywhere you want.
 
 ### Step 4: Download the local database
@@ -75,3 +75,5 @@ Step 12: Change the code
 ***
 
 From here, you can start modifying the Static Void Games source. Take a look at the [issues page](https://github.com/KevinWorkman/StaticVoidGames/issues) for ideas, or create your own issues!
+
+When you've made a change you want to see on the live site, [make a pull request](https://help.github.com/articles/using-pull-requests)!
