@@ -16,9 +16,9 @@ Versions of the S3 content can be downloaded from here: http://s3.staticvoidgame
 
 **Step 4:** Edit the local.properties file in your Static Void Games source code so these 4 properties match your S3 account:
 
-`s3.bucket=your.bucket.name`
-`s3.endpoint=http://your.s3.url`
-`aws.secretKey=YOUR_SECRET_KEY`
-`aws.accessKey=YOUR_ACCESS_KEY`
+`s3.bucket=your.bucket.name
+s3.endpoint=http://your.s3.url
+aws.secretKey=YOUR_SECRET_KEY
+aws.accessKey=YOUR_ACCESS_KEY'
 
 **Step 5:** Now you can run uploading code, and anything you upload will go to your S3 account.
