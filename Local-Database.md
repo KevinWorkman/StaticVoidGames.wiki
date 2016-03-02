@@ -1,4 +1,4 @@
-The most recent local database can be downloaded here: http://s3.StaticVoidGames.com/local/StaticVoidGamesDerbyDB_201502081115.zip
+The most recent local database can be downloaded here: http://s3.staticvoidgames.com/local/index.html
 
 That zip file contains a single directory: StaticVoidGamesDerbyDB. This directory is a [Derby](http://db.apache.org/derby/) database containing a localized version of the Static Void Games database that can be used to run Static Void Games locally.
 
