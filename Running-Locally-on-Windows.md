@@ -22,7 +22,7 @@
 Go to [this page](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-Database) for instructions.
 
 ### Step 3.5 (OPTIONAL): Download the S3 zip and upload it to your own S3 account.
-You only need to do this if you'll be interacting with uploads (new games, images, etc). This requires an AWS account. I still have to put this together.
+You only need to do this if you'll be interacting with uploads (new games, images, etc). This requires an AWS account. Go to [this page](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-S3) for instructions.
 
 ### Step 4: Download the code from GitHub
 
