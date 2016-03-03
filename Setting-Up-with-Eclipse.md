@@ -15,11 +15,16 @@ You can use any IDE to modify the code, but Eclipse is what I use, so I figured 
 
 ### Step 3: Download the source
 * Go to the [repository homepage](https://github.com/KevinWorkman/StaticVoidGames) and either clone or fork the repository. This will give you a copy of the source code in your own GitHub repository.
-* Go to the [local database](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-Database) page and download the latest copy of the local database. Unzip it anywhere you want.
+* You can also just download the zip, and unzip it to whatever directory you want.
 
 ### Step 4: Download the local database
-* Go to the [local database](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-Database) page and download the local database zip file.
+* Go to the [local database](http://s3.staticvoidgames.com/local/index.html) page and download the local database zip file.
 * The zip contains a single directory. Unzip the directory wherever you want.
+
+### Step 4.5 (Optional): Download S3
+* You only have to do this if you're going to be modifying the code that handle uploads.
+* You can come back and set this part up later.
+* But if you want to modify the uploading code, then follow [these directions](https://github.com/KevinWorkman/StaticVoidGames/wiki/Local-S3).
 
 ### Step 5: Download Eclipse
 * Go to the [eclipse downloads](https://www.eclipse.org/downloads/) page and download a copy of Eclipse.
@@ -45,6 +50,7 @@ You can use any IDE to modify the code, but Eclipse is what I use, so I figured 
 ### Step 9: Point the code to your local database
 * In eclipse, double-click the "local.properties" file.
 * Change the database.location to point to the StaticVoidGamesDerbyDB directory you unzipped in step 4.
+* If you're using your own S3 from step 4.5, change those settings now too.
 
 ### Step 10: Tell Eclipse about Tomcat (optional, see alternate Step 11)
 * Go to the Servers tab. If you don't see the Servers tab, then click Window -> Show View -> Other -> Server -> Servers. 
